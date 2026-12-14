@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<files psalm-version="6.21.4@72023213487628df0bc5b2e02d68cbac614b7ef5">
+  <file src="src/ContaoManager/Plugin.php">
+    <MissingOverrideAttribute>
+      <code><![CDATA[public function getBundles(ParserInterface $parser): array]]></code>
+    </MissingOverrideAttribute>
+    <UnusedClass>
+      <code><![CDATA[Plugin]]></code>
+    </UnusedClass>
+  </file>
+  <file src="src/DCA/NewsDCA.php">
+    <PossiblyUnusedMethod>
+      <code><![CDATA[hookLoadDataContainer]]></code>
+    </PossiblyUnusedMethod>
+  </file>
+  <file src="src/Database/Schema.php">
+    <PossiblyUnusedMethod>
+      <code><![CDATA[__construct]]></code>
+    </PossiblyUnusedMethod>
+  </file>
+  <file src="src/DependencyInjection/HofffContaoLanguageRelationsNewsExtension.php">
+    <MissingOverrideAttribute>
+      <code><![CDATA[public function load(array $configs, ContainerBuilder $container): void]]></code>
+    </MissingOverrideAttribute>
+    <UnusedClass>
+      <code><![CDATA[HofffContaoLanguageRelationsNewsExtension]]></code>
+    </UnusedClass>
+  </file>
+  <file src="src/EventListener/SqlCommandsListener.php">
+    <InvalidReturnStatement>
+      <code><![CDATA[$queries]]></code>
+    </InvalidReturnStatement>
+    <InvalidReturnType>
+      <code><![CDATA[array<string,string>]]></code>
+    </InvalidReturnType>
+    <UnusedClass>
+      <code><![CDATA[SqlCommandsListener]]></code>
+    </UnusedClass>
+  </file>
+  <file src="src/LanguageRelationsNews.php">
+    <PossiblyUnusedMethod>
+      <code><![CDATA[hookLanguageSwitcher]]></code>
+    </PossiblyUnusedMethod>
+  </file>
+  <file src="src/Migration/ViewsMigration.php">
+    <MissingOverrideAttribute>
+      <code><![CDATA[public function run(): MigrationResult]]></code>
+      <code><![CDATA[public function shouldRun(): bool]]></code>
+    </MissingOverrideAttribute>
+    <UnusedClass>
+      <code><![CDATA[ViewsMigration]]></code>
+    </UnusedClass>
+  </file>
+  <file src="src/Util/ContaoNewsUtil.php">
+    <DeprecatedMethod>
+      <code><![CDATA[News::generateNewsUrl($news)]]></code>
+    </DeprecatedMethod>
+  </file>
+</files>
