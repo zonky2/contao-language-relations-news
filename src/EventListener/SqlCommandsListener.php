@@ -35,10 +35,12 @@ final class SqlCommandsListener
                 continue;
             }
 
-            $queries['hofff-contao-language-relations-news'][$view->getName()] = $this->connection->getDatabasePlatform()->getCreateViewSQL(
+            $createViewSql = $this->connection->getDatabasePlatform()->getCreateViewSQL(
                 $view->getName(),
                 $view->getSql()
             );
+
+            $queries['hofff-contao-language-relations-news'][$view->getName()] = $createViewSql;
         }
 
         return $queries;
